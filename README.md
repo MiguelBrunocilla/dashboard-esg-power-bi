@@ -2,6 +2,8 @@
 
 Dashboard em **Power BI** para acompanhar indicadores ambientais de uma empresa fictícia com 10 unidades em 10 países: **emissões de gases de efeito estufa, água e resíduos**, comparados com metas anuais.
 
+![Página Carbono](img/carbono.png)
+
 > **Dados fictícios.** Todas as bases foram criadas para fins de estudo e não representam nenhuma empresa real.
 
 ## Objetivo
@@ -14,13 +16,23 @@ Reunir em um só painel os três temas ambientais mais cobrados em relatórios E
 
 ## Páginas do relatório
 
-| Página | O que mostra |
-|---|---|
-| **Emissões** | Total de emissões (tCO2e) por escopo (1, 2 e 3), evolução mensal contra a meta, mapa por país com desvio da meta, custo de compensação (offset) e alertas de unidades acima da meta |
-| **Recursos Hídricos** | Captação e reuso de água, taxa de reuso, consumo em áreas de alto risco hídrico e ranking das instalações |
-| **Resíduos** | Resíduos gerados e perigosos, taxa de desvio de aterro (circularidade), destinação por país, custo total e custo médio por tonelada |
+O painel tem três abas, com botões para navegar entre elas: **Carbono**, **Água** e **Resíduo**.
 
-Todas as páginas têm filtros de período (ano e mês), país e fonte, e botões de navegação entre as páginas.
+| Aba | O que mostra |
+|---|---|
+| **Carbono** | Emissões realizadas (tCO2e) contra o teto da meta, fontes de emissão por escopo (1, 2 e 3), evolução anual contra a meta, mapa por país com status em relação à meta, custo de compensação e um quadro de alertas e prioridades |
+| **Água** | Captação total, consumo em áreas de alto risco hídrico, taxa de reuso, ranking de captação por instalação e evolução mensal de captação vs. reuso |
+| **Resíduo** | Resíduos totais e perigosos, taxa de circularidade (desvio de aterro), destinação por tipo de material e por unidade, custo médio por tonelada e composição por periculosidade |
+
+Todas as abas têm filtros de período e região, além de um filtro específico de cada tema (fonte de emissão, nível de risco hídrico ou tipo de material).
+
+### Água
+
+![Página Água](img/agua.png)
+
+### Resíduo
+
+![Página Resíduo](img/residuos.png)
 
 ## Modelo de dados
 
@@ -53,6 +65,7 @@ Power BI Desktop · DAX · Power Query · Excel
 |---|---|
 | `Centro de Comando ESG Global.pbix` | Relatório do Power BI (abra no Power BI Desktop) |
 | `dados/` | As 7 bases em Excel usadas no modelo |
+| `img/` | Prints das três abas do painel |
 
 Para abrir com os dados, baixe o repositório e, se o Power BI pedir, aponte as fontes para os arquivos da pasta `dados/` (**Transformar dados → Configurações da fonte de dados**).
 
